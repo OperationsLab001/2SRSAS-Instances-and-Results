@@ -210,7 +210,7 @@ O[i,t] =
 
 so `kappa=0.25`.
 
-Because the manuscript explains that changing `|Omega|` may change sample-calibrated DET/RO inputs and physical bounds, these derived arrays are stored separately for each training scenario size.
+Each NumPy file stores the mean training demand, staffing bounds and emergency-capacity limits separately for each scenario count.
 
 ## 8. Out-of-sample demand
 
