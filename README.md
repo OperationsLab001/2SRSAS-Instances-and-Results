@@ -1,75 +1,71 @@
-# 2SRSAS Concrete Benchmark Instance Set
+# 2SRSAS experimental data and results
 
-**Release date:** 2025-11-12  
-**Format:** NumPy compressed archive (`.npz`)  
-**Number of base instances:** 30  
-**Classes:** `(3,6,12,20)`, `(5,10,24,40)`, `(8,15,24,60)` with ten base instances in each class.
+Materials accompanying *Integrated Staffing and Scheduling for a Multiclass Service System under Arrival-Rate Uncertainty: A Two-Stage Scenario-Based Robust Optimization Approach*.
 
-## 1\. Scope and provenance
+## 1. Experimental inputs
 
-This release provides concrete Python-readable benchmark instances for:
+The study covers 30 base instances across three size classes. The NumPy files in `instances/` provide the shift, skill, cost and demand arrays for the public benchmark. Supplementary Section S1.1 identifies the planning-instance collection used in the study under `Data/model_parameter_txt/` in the supplementary deposit. The two collections use corresponding class and replicate indices but contain different demand arrays. For Tables 4–7 the available records identify the experimental configuration and its reported mean. For Table 8 the baseline cost components are the inputs to the fixed-policy calculation.
 
-**Integrated Staffing and Scheduling for a Multiclass Service System under Arrival-Rate Uncertainty: A Two-Stage Scenario-Based Robust Optimization Approach**
+The seven instances used for the independent optimality experiment in Appendix E are included in this archive, together with the results and returned plans for every case and method.
 
-The source documents specify the model parameters, parameter distributions, demand-generation formulas, correlation structure, scenario probabilities, robustness parameters, staffing-bound formulas, emergency-capacity scaling, and training/testing seed mapping.
+## 2. Files by manuscript section
 
-The source documents also state that the fixed saved instance and demand arrays used in the reported experiments are the reference inputs, and that seeds alone do not uniquely determine a historical random-number implementation or draw order. Therefore, this release should be understood as a **new fully specified concrete benchmark release generated from the documented rules**, not as a byte-for-byte recovery of unavailable historical arrays. Once this archive is used as the released benchmark set, the `.npz` files themselves are the authoritative inputs for this release.
+| Manuscript location | Files | Contents |
+|---|---|---|
+| Section 6.1 and Table 3 | [Benchmark instances](instances/) and [experimental parameters](results/experimental_parameters.csv) | Three size classes, ten replicates per class, four training scenario counts |
+| Tables 4–8 | [Results index](results/README.md) | Algorithm comparisons, ablation results, out-of-sample evaluations and fixed-policy price sensitivity |
+| Section 6.1 and Appendix E, Table E.9 | [Small-instance results](small_validation/results.csv), [inputs and returned plans](small_validation/verification.json), [verification script](small_validation/verify.py) | Seven cases evaluated by the extensive formulation (EF), BD and IBBC |
 
-## 2\. Directory structure
+The case IDs A0–A2 and B0–B3 identify the Appendix E experiments. The JSON file records each case's inputs, all 21 solutions, certified bounds and primal recourse evaluations by demand pattern. The CSV contains one row per case and method. To repeat the comparisons, copy the small_validation directory to a working directory and run the following command with Python 3.12, gurobipy 13.0.2 and a working Gurobi license. The script writes results.csv and verification.json beside itself.
 
-```text
-2SRSAS\_Instance\_Set\_2025-11-12/
-├── README.md
-└── instances/
-    ├── small/   # b01-b10: I=3, J=6, T=12, S=20 shifts/type
-    ├── medium/  # b11-b20: I=5, J=10, T=24, S=40 shifts/type
-    └── large/   # b21-b30: I=8, J=15, T=24, S=60 shifts/type
-```
+~~~sh
+python small_validation/verify.py
+~~~
 
-Each `.npz` file is self-contained.
+Sections 3–10 describe the NumPy file layout. Instance IDs b01–b10, b11–b20 and b21–b30 identify the small, medium and large classes, respectively.
 
-## 3\. Python loading example
+## 3. Python loading example
 
 ```python
 import json
 import numpy as np
 
-path = "instances/medium/2SRSAS\_medium\_b11\_I5\_J10\_T24\_S40.npz"
+path = "instances/medium/2SRSAS_medium_b11_I5_J10_T24_S40.npz"
 
-with np.load(path, allow\_pickle=False) as d:
-    meta = json.loads(str(d\["metadata\_json"]))
-    A = d\["compatibility\_A"]
-    mu = d\["mu\_service\_rate"]
-    tau = d\["tau\_service\_requirement"]
-    rho = d\["rho\_capacity\_factor"]
-    coverage = d\["shift\_coverage"]
-    nominal32 = d\["train\_nominal\_Omega32"]
-    test = d\["test\_demand\_1000"]
+with np.load(path, allow_pickle=False) as d:
+    meta = json.loads(str(d["metadata_json"]))
+    A = d["compatibility_A"]
+    mu = d["mu_service_rate"]
+    tau = d["tau_service_requirement"]
+    rho = d["rho_capacity_factor"]
+    coverage = d["shift_coverage"]
+    nominal32 = d["train_nominal_Omega32"]
+    test = d["test_demand_1000"]
 
-print(meta\["dimensions"])
+print(meta["dimensions"])
 print(A.shape, nominal32.shape, test.shape)
 ```
 
-No `pickle` objects are used. `allow\_pickle=False` is sufficient.
+No `pickle` objects are used. `allow_pickle=False` is sufficient.
 
-## 4\. Core arrays in every instance
+## 4. Core arrays in every instance
 
 ### Sets and dimensions
 
-* `I\_index`: employee-type indices, zero based.
-* `J\_index`: customer-class indices, zero based.
-* `T\_index`: period indices, zero based.
-* Dimensions are also stored in `metadata\_json`.
+* `I_index`: employee-type indices, zero based.
+* `J_index`: customer-class indices, zero based.
+* `T_index`: period indices, zero based.
+* Dimensions are also stored in `metadata_json`.
 
 ### Skill compatibility and service parameters
 
-* `compatibility\_A` — shape `(I,J)`, entries 0/1.
-* `mu\_service\_rate` — shape `(I,J)`, generated from `U\[0.8,1.5]`.
-* `tau\_service\_requirement` — shape `(I,J)`, `1/mu`.
-* `rho\_capacity\_factor` — shape `(I,T)`, generated from `U\[0.75,1.00]`.
-* `cO\_emergency\_cost` — shape `(I,T)`, generated from `U\[20,40]`.
-* `pA\_abandonment\_penalty` — shape `(J,)`, generated from `U\[80,150]`.
-* `pR\_backlog\_penalty` — shape `(J,)`, generated from `U\[10,30]`.
+* `compatibility_A` — shape `(I,J)`, entries 0/1.
+* `mu_service_rate` — shape `(I,J)`, generated from `U[0.8,1.5]`.
+* `tau_service_requirement` — shape `(I,J)`, `1/mu`.
+* `rho_capacity_factor` — shape `(I,T)`, generated from `U[0.75,1.00]`.
+* `cO_emergency_cost` — shape `(I,T)`, generated from `U[20,40]`.
+* `pA_abandonment_penalty` — shape `(J,)`, generated from `U[80,150]`.
+* `pR_backlog_penalty` — shape `(J,)`, generated from `U[10,30]`.
 
 The baseline compatibility matrix is generated with target probability `phi=0.50`, then repaired in the documented order: first empty customer-class columns, then empty employee-type rows.
 
@@ -77,65 +73,65 @@ The baseline compatibility matrix is generated with target probability `phi=0.50
 
 Each class contains exactly the documented average number of feasible shifts per employee type (`S=20`, `40`, or `60`). A shift is a consecutive block of 2, 4, 6, or 8 periods.
 
-* `shift\_type` — employee type owning each shift.
-* `shift\_local\_id` — shift id within its employee type.
-* `shift\_start\_0based` — first covered period.
-* `shift\_length` — number of consecutive covered periods.
-* `cS\_shift\_cost` — shift-assignment cost, generated from `U\[80,140]`.
-* `shift\_coverage` — shape `(number\_of\_shifts,T)`, binary coverage matrix.
+* `shift_type` — employee type owning each shift.
+* `shift_local_id` — shift id within its employee type.
+* `shift_start_0based` — first covered period.
+* `shift_length` — number of consecutive covered periods.
+* `cS_shift_cost` — shift-assignment cost, generated from `U[80,140]`.
+* `shift_coverage` — shape `(number_of_shifts,T)`, binary coverage matrix.
 
-For a shift row `s`, `shift\_coverage\[s,t]` is the stored version of `a\_ist`.
+For a shift row `s`, `shift_coverage[s,t]` is the stored version of `a_ist`.
 
 ### Baseline demand
 
-* `b\_class\_demand\_level` — class-specific level `b\_j \~ U\[4,6]`.
-* `h\_time\_profile` — `1 - 0.30\*cos(2\*pi\*(t-0.5)/T)`.
-* `lambda0\_baseline\_demand` — shape `(J,T)`, `b\_j\*h\_t`.
+* `b_class_demand_level` — class-specific level `b_j ~ U[4,6]`.
+* `h_time_profile` — `1 - 0.30*cos(2*pi*(t-0.5)/T)`.
+* `lambda0_baseline_demand` — shape `(J,T)`, `b_j*h_t`.
 
 ### Correlation structure
 
-* `Sigma\_J` — cross-class correlation matrix with off-diagonal correlation `0.30`.
-* `Sigma\_T` — temporal AR-like correlation matrix with element `0.60^|t-t'|`.
-* `sigma\_lambda = 0.20` is stored in `metadata\_json`.
+* `Sigma_J` — cross-class correlation matrix with off-diagonal correlation `0.30`.
+* `Sigma_T` — temporal AR-like correlation matrix with element `0.60^|t-t'|`.
+* `sigma_lambda = 0.20` is stored in `metadata_json`.
 
 Nominal scenario demand is generated by
 
 ```text
-bar\_lambda\[j,t] =
-    max(1, round(lambda0\[j,t] \* (1 + 0.20 \* epsilon\[j,t])))
+bar_lambda[j,t] =
+    max(1, round(lambda0[j,t] * (1 + 0.20 * epsilon[j,t])))
 ```
 
-with Gaussian perturbations having covariance `Sigma\_J ⊗ Sigma\_T`.
+with Gaussian perturbations having covariance `Sigma_J ⊗ Sigma_T`.
 
 This release uses NumPy `rint` for the documented rounding operation.
 
-## 5\. Scenario sets
+## 5. Scenario sets
 
-For every base instance, four **distinct** training samples are stored:
+Each NumPy instance stores four training samples:
 
-* `train\_nominal\_Omega8`
-* `train\_nominal\_Omega16`
-* `train\_nominal\_Omega32`
-* `train\_nominal\_Omega64`
+* `train_nominal_Omega8`
+* `train_nominal_Omega16`
+* `train_nominal_Omega32`
+* `train_nominal_Omega64`
 
 They are drawn sequentially from the documented training seed
 
 ```text
-seed\_train(b) = 2026 + 1000\*b
+seed_train(b) = 2026 + 1000*b
 ```
 
 and therefore are not nested prefixes of one 64-scenario array.
 
 Corresponding equal scenario probabilities are stored as:
 
-* `scenario\_probability\_Omega8`
-* `scenario\_probability\_Omega16`
-* `scenario\_probability\_Omega32`
-* `scenario\_probability\_Omega64`
+* `scenario_probability_Omega8`
+* `scenario_probability_Omega16`
+* `scenario_probability_Omega32`
+* `scenario_probability_Omega64`
 
 with every probability equal to `1/|Omega|`.
 
-## 6\. Robust uncertainty parameters
+## 6. Robust uncertainty parameters
 
 The documented deviation factors are
 
@@ -148,110 +144,110 @@ with baseline `alpha=0.20`.
 For every scenario-set size, the archive stores the explicit deviation tensor
 
 ```text
-hat\_lambda = alpha \* train\_nominal
+hat_lambda = alpha * train_nominal
 ```
 
 under names such as:
 
-* `hat\_lambda\_alpha010\_Omega32`
-* `hat\_lambda\_alpha020\_Omega32`
-* `hat\_lambda\_alpha030\_Omega32`
+* `hat_lambda_alpha010_Omega32`
+* `hat_lambda_alpha020_Omega32`
+* `hat_lambda_alpha030_Omega32`
 
 The documented budget factors are
 
 ```text
 q ∈ {0.10, 0.20, 0.30}
-Gamma = floor(q\*J\*T)
+Gamma = floor(q*J*T)
 ```
 
 and the explicit integer budgets are stored under names such as:
 
-* `Gamma\_q010\_Omega32`
-* `Gamma\_q020\_Omega32`
-* `Gamma\_q030\_Omega32`
+* `Gamma_q010_Omega32`
+* `Gamma_q020_Omega32`
+* `Gamma_q030_Omega32`
 
 For the three classes these equal:
 
-|Class|J\*T|q=0.10|q=0.20|q=0.30|
+|Class|J*T|q=0.10|q=0.20|q=0.30|
 |-|-:|-:|-:|-:|
 |3-6-12-20|72|7|14|21|
 |5-10-24-40|240|24|48|72|
 |8-15-24-60|360|36|72|108|
 
-## 7\. Staffing bounds and emergency-capacity limits
+## 7. Staffing bounds and emergency-capacity limits
 
 For each scenario-set size, the file stores:
 
-* `mean\_train\_demand\_OmegaN`
-* `bar\_tau\_OmegaN`
-* `bar\_rho\_OmegaN`
-* `N\_ref\_OmegaN`
-* `N\_min\_OmegaN`
-* `N\_max\_OmegaN`
-* `O\_emergency\_limit\_OmegaN`
+* `mean_train_demand_OmegaN`
+* `bar_tau_OmegaN`
+* `bar_rho_OmegaN`
+* `N_ref_OmegaN`
+* `N_min_OmegaN`
+* `N_max_OmegaN`
+* `O_emergency_limit_OmegaN`
 
 The formulas are:
 
 ```text
-bar\_lambda\[j,t] = mean of nominal scenario demand
-bar\_tau\[j]      = average tau\[i,j] over compatible employee types
-bar\_rho\[t]      = average rho\[i,t] over employee types
+bar_lambda[j,t] = mean of nominal scenario demand
+bar_tau[j]      = average tau[i,j] over compatible employee types
+bar_rho[t]      = average rho[i,t] over employee types
 
-N\_ref = ceil(
-    max\_t sum\_j bar\_tau\[j] \* bar\_lambda\[j,t] / bar\_rho\[t]
+N_ref = ceil(
+    max_t sum_j bar_tau[j] * bar_lambda[j,t] / bar_rho[t]
 )
 
-N\_min = ceil(0.8 \* N\_ref)
-N\_max = ceil(1.4 \* N\_ref)
+N_min = ceil(0.8 * N_ref)
+N_max = ceil(1.4 * N_ref)
 ```
 
 The baseline emergency-capacity limit is
 
 ```text
-O\[i,t] =
-    0.25 \* sum\_{j compatible with i} tau\[i,j] \* bar\_lambda\[j,t]
+O[i,t] =
+    0.25 * sum_{j compatible with i} tau[i,j] * bar_lambda[j,t]
 ```
 
 so `kappa=0.25`.
 
 Because the manuscript explains that changing `|Omega|` may change sample-calibrated DET/RO inputs and physical bounds, these derived arrays are stored separately for each training scenario size.
 
-## 8\. Out-of-sample demand
+## 8. Out-of-sample demand
 
 Each instance stores
 
-* `test\_demand\_1000` — shape `(1000,J,T)`.
+* `test_demand_1000` — shape `(1000,J,T)`.
 
 It is generated from the same correlated demand process using the independent documented testing seed
 
 ```text
-seed\_test(b) = 2026 + 1000\*b + 500.
+seed_test(b) = 2026 + 1000*b + 500.
 ```
 
 The same test set can therefore be used to evaluate DET, SP, RO, and SRO for the base instance.
 
-## 9\. Additional experimental constants
+## 9. Additional experimental constants
 
-`metadata\_json` records:
+`metadata_json` records:
 
 * master seed `2026`;
-* `sigma\_lambda=0.20`;
-* `rho\_T=0.60`;
-* `rho\_J=0.30`;
+* `sigma_lambda=0.20`;
+* `rho_T=0.60`;
+* `rho_J=0.30`;
 * baseline `phi=0.50`;
 * baseline `kappa=0.25`;
 * `alpha = {0.10,0.20,0.30}`;
 * `q = {0.10,0.20,0.30}`;
 * cost-ratio values `chi = {0.50,0.75,1.00,1.25,1.50,2.00}`;
 * skill-flexibility sensitivity targets `{0.25,0.40,0.55,0.70,0.85,1.00}`;
-* `N\_test=1000`;
+* `N_test=1000`;
 * time limit `3600 s`;
 * target relative optimality tolerance `1e-4`;
-* `epsilon\_score=epsilon\_lazy=1e-5`.
+* `epsilon_score=epsilon_lazy=1e-5`.
 
 The solver settings are retained as experiment metadata; they are not structural coefficients of the mathematical instance.
 
-## 10\. Units
+## 10. Units
 
 The files follow the dimensional interpretation in the manuscript:
 
@@ -261,21 +257,4 @@ The files follow the dimensional interpretation in the manuscript:
 * `rho`: dimensionless effective-capacity factor;
 * `O`: effective working-time capacity units.
 
-## 11\. Release-specific RNG convention
-
-The documents give master seed `2026` but do not give the historical random draw order used to produce the saved physical instance arrays. To make this release independently reproducible, physical parameters for base instance `b` use:
-
-```python
-np.random.default\_rng(
-    np.random.SeedSequence(\[2026, b, 271828])
-)
-```
-
-This convention is stored in each instance's `metadata\_json`. It is a release-specific deterministic convention, not a claim about an unavailable historical implementation.
-
-Training and testing demand seeds follow the manuscript/supplement exactly.
-
-## 12\. Important reproducibility statement
-
-These `.npz` files are concrete benchmark inputs. If they are distributed with the paper, future replication should load these saved arrays directly instead of regenerating them from distributions. 
-
+The physical-parameter generator and seed for each NumPy file are recorded in its metadata_json field under physical_parameter_rng.

@@ -1,0 +1,5782 @@
+{
+  "python": "3.12.14",
+  "gurobi": [
+    13,
+    0,
+    2
+  ],
+  "pattern_index": "zero-based j*T+t",
+  "instances": [
+    {
+      "id": "A0",
+      "horizon": 2,
+      "budgets": [
+        0,
+        0
+      ],
+      "probabilities": [
+        0.4,
+        0.6
+      ],
+      "workforce": [
+        1,
+        4
+      ],
+      "shifts": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shift_cost": [
+        [
+          4.1,
+          2.35,
+          2.65
+        ],
+        [
+          5.7,
+          3.05,
+          3.25
+        ]
+      ],
+      "service_time": [
+        [
+          1.0,
+          null
+        ],
+        [
+          1.4,
+          0.8
+        ]
+      ],
+      "capacity": [
+        [
+          2.0,
+          2.2
+        ],
+        [
+          1.8,
+          2.0
+        ]
+      ],
+      "emergency_limit": [
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "emergency_cost": [
+        [
+          2.0,
+          2.0
+        ],
+        [
+          2.5,
+          2.5
+        ]
+      ],
+      "abandonment": [
+        5.0,
+        4.5
+      ],
+      "backlog": [
+        2.0,
+        2.5
+      ],
+      "nominal": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "deviation": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "A1",
+      "horizon": 2,
+      "budgets": [
+        1,
+        1
+      ],
+      "probabilities": [
+        0.4,
+        0.6
+      ],
+      "workforce": [
+        1,
+        4
+      ],
+      "shifts": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shift_cost": [
+        [
+          4.1,
+          2.35,
+          2.65
+        ],
+        [
+          5.7,
+          3.05,
+          3.25
+        ]
+      ],
+      "service_time": [
+        [
+          1.0,
+          null
+        ],
+        [
+          1.4,
+          0.8
+        ]
+      ],
+      "capacity": [
+        [
+          2.0,
+          2.2
+        ],
+        [
+          1.8,
+          2.0
+        ]
+      ],
+      "emergency_limit": [
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "emergency_cost": [
+        [
+          2.0,
+          2.0
+        ],
+        [
+          2.5,
+          2.5
+        ]
+      ],
+      "abandonment": [
+        5.0,
+        4.5
+      ],
+      "backlog": [
+        2.0,
+        2.5
+      ],
+      "nominal": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "deviation": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "horizon": 2,
+      "budgets": [
+        1,
+        2
+      ],
+      "probabilities": [
+        0.4,
+        0.6
+      ],
+      "workforce": [
+        1,
+        4
+      ],
+      "shifts": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shift_cost": [
+        [
+          4.1,
+          2.35,
+          2.65
+        ],
+        [
+          5.7,
+          3.05,
+          3.25
+        ]
+      ],
+      "service_time": [
+        [
+          1.0,
+          null
+        ],
+        [
+          1.4,
+          0.8
+        ]
+      ],
+      "capacity": [
+        [
+          2.0,
+          2.2
+        ],
+        [
+          1.8,
+          2.0
+        ]
+      ],
+      "emergency_limit": [
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "emergency_cost": [
+        [
+          2.0,
+          2.0
+        ],
+        [
+          2.5,
+          2.5
+        ]
+      ],
+      "abandonment": [
+        5.0,
+        4.5
+      ],
+      "backlog": [
+        2.0,
+        2.5
+      ],
+      "nominal": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "deviation": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "B0",
+      "horizon": 3,
+      "budgets": [
+        0,
+        0
+      ],
+      "probabilities": [
+        0.4,
+        0.6
+      ],
+      "workforce": [
+        1,
+        4
+      ],
+      "shifts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "shift_cost": [
+        [
+          4.1,
+          2.35,
+          2.65
+        ],
+        [
+          5.7,
+          3.05,
+          3.25
+        ]
+      ],
+      "service_time": [
+        [
+          1.0,
+          null
+        ],
+        [
+          1.4,
+          0.8
+        ]
+      ],
+      "capacity": [
+        [
+          2.0,
+          2.2,
+          1.8
+        ],
+        [
+          1.8,
+          2.0,
+          2.2
+        ]
+      ],
+      "emergency_limit": [
+        [
+          0.7,
+          0.7,
+          0.7
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "emergency_cost": [
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.5,
+          2.5,
+          2.5
+        ]
+      ],
+      "abandonment": [
+        5.0,
+        4.5
+      ],
+      "backlog": [
+        2.0,
+        2.5
+      ],
+      "nominal": [
+        [
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ]
+      ],
+      "deviation": [
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "B1",
+      "horizon": 3,
+      "budgets": [
+        1,
+        1
+      ],
+      "probabilities": [
+        0.4,
+        0.6
+      ],
+      "workforce": [
+        1,
+        4
+      ],
+      "shifts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "shift_cost": [
+        [
+          4.1,
+          2.35,
+          2.65
+        ],
+        [
+          5.7,
+          3.05,
+          3.25
+        ]
+      ],
+      "service_time": [
+        [
+          1.0,
+          null
+        ],
+        [
+          1.4,
+          0.8
+        ]
+      ],
+      "capacity": [
+        [
+          2.0,
+          2.2,
+          1.8
+        ],
+        [
+          1.8,
+          2.0,
+          2.2
+        ]
+      ],
+      "emergency_limit": [
+        [
+          0.7,
+          0.7,
+          0.7
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "emergency_cost": [
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.5,
+          2.5,
+          2.5
+        ]
+      ],
+      "abandonment": [
+        5.0,
+        4.5
+      ],
+      "backlog": [
+        2.0,
+        2.5
+      ],
+      "nominal": [
+        [
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ]
+      ],
+      "deviation": [
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "B2",
+      "horizon": 3,
+      "budgets": [
+        1,
+        2
+      ],
+      "probabilities": [
+        0.4,
+        0.6
+      ],
+      "workforce": [
+        1,
+        4
+      ],
+      "shifts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "shift_cost": [
+        [
+          4.1,
+          2.35,
+          2.65
+        ],
+        [
+          5.7,
+          3.05,
+          3.25
+        ]
+      ],
+      "service_time": [
+        [
+          1.0,
+          null
+        ],
+        [
+          1.4,
+          0.8
+        ]
+      ],
+      "capacity": [
+        [
+          2.0,
+          2.2,
+          1.8
+        ],
+        [
+          1.8,
+          2.0,
+          2.2
+        ]
+      ],
+      "emergency_limit": [
+        [
+          0.7,
+          0.7,
+          0.7
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "emergency_cost": [
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.5,
+          2.5,
+          2.5
+        ]
+      ],
+      "abandonment": [
+        5.0,
+        4.5
+      ],
+      "backlog": [
+        2.0,
+        2.5
+      ],
+      "nominal": [
+        [
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ]
+      ],
+      "deviation": [
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "B3",
+      "horizon": 3,
+      "budgets": [
+        1,
+        2
+      ],
+      "probabilities": [
+        0.4,
+        0.6
+      ],
+      "workforce": [
+        1,
+        2
+      ],
+      "shifts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "shift_cost": [
+        [
+          4.1,
+          2.35,
+          2.65
+        ],
+        [
+          5.7,
+          3.05,
+          3.25
+        ]
+      ],
+      "service_time": [
+        [
+          1.0,
+          null
+        ],
+        [
+          1.4,
+          0.8
+        ]
+      ],
+      "capacity": [
+        [
+          2.0,
+          2.2,
+          1.8
+        ],
+        [
+          1.8,
+          2.0,
+          2.2
+        ]
+      ],
+      "emergency_limit": [
+        [
+          0.7,
+          0.7,
+          0.7
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "emergency_cost": [
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          2.5,
+          2.5,
+          2.5
+        ]
+      ],
+      "abandonment": [
+        5.0,
+        4.5
+      ],
+      "backlog": [
+        2.0,
+        2.5
+      ],
+      "nominal": [
+        [
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ]
+      ],
+      "deviation": [
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "case": "A0",
+      "method": "EF",
+      "status": "OPTIMAL",
+      "objective": 13.25,
+      "bound": 13.25,
+      "relative_gap": 0.0,
+      "staff_cost": 12.85,
+      "q1": 1.0000000000000009,
+      "q2": 0.0,
+      "replay": 13.25,
+      "seconds": 0.011172099970281124,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "blocks": 2
+      },
+      "dual_maxima": [
+        1.0,
+        -0.0
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A0",
+      "method": "BD",
+      "status": "OPTIMAL",
+      "objective": 13.250000000000002,
+      "bound": 13.250000000000002,
+      "relative_gap": 0.0,
+      "staff_cost": 12.85,
+      "q1": 1.0000000000000009,
+      "q2": 0.0,
+      "replay": 13.25,
+      "seconds": 0.14922209997894242,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "cuts": 13,
+        "iterations": 8
+      },
+      "dual_maxima": [
+        1.0,
+        -0.0
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A0",
+      "method": "IBBC",
+      "status": "OPTIMAL",
+      "objective": 13.25,
+      "bound": 13.25,
+      "relative_gap": 0.0,
+      "staff_cost": 12.85,
+      "q1": 1.0000000000000009,
+      "q2": 0.0,
+      "replay": 13.25,
+      "seconds": 0.05448130000149831,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "lazy": 0,
+        "mis": 0,
+        "standard_user": 0,
+        "fractional": 3,
+        "repairs": 2
+      },
+      "dual_maxima": [
+        1.0,
+        -0.0
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A1",
+      "method": "EF",
+      "status": "OPTIMAL",
+      "objective": 19.15642857142857,
+      "bound": 19.15642857142857,
+      "relative_gap": 0.0,
+      "staff_cost": 14.45,
+      "q1": 5.9375,
+      "q2": 3.8857142857142852,
+      "replay": 19.15642857142857,
+      "seconds": 0.03477889997884631,
+      "x": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "blocks": 10
+      },
+      "dual_maxima": [
+        5.937500000000001,
+        3.8857142857142852
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 4.428571428571429,
+            "quantities": {
+              "emergency": 1.1000000000000003,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.0142857142857138,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 1.571428571428572,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 5.9375,
+            "quantities": {
+              "emergency": 0.5,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.875
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.8571428571428568,
+            "quantities": {
+              "emergency": 0.4285714285714284,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 3.8857142857142852,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.9428571428571426
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 2.878571428571429,
+            "quantities": {
+              "emergency": 1.2,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.08571428571428588,
+              "terminal_backlog": 0.02857142857142861
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 1.0285714285714285,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857142
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A1",
+      "method": "BD",
+      "status": "OPTIMAL",
+      "objective": 19.156428571428563,
+      "bound": 19.156428571428563,
+      "relative_gap": 0.0,
+      "staff_cost": 14.45,
+      "q1": 5.9375,
+      "q2": 3.8857142857142852,
+      "replay": 19.15642857142857,
+      "seconds": 0.06774180004140362,
+      "x": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "cuts": 12,
+        "iterations": 7
+      },
+      "dual_maxima": [
+        5.937500000000001,
+        3.8857142857142852
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 4.428571428571429,
+            "quantities": {
+              "emergency": 1.1000000000000003,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.0142857142857138,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 1.571428571428572,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 5.9375,
+            "quantities": {
+              "emergency": 0.5,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.875
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.8571428571428568,
+            "quantities": {
+              "emergency": 0.4285714285714284,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 3.8857142857142852,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.9428571428571426
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 2.878571428571429,
+            "quantities": {
+              "emergency": 1.2,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.08571428571428588,
+              "terminal_backlog": 0.02857142857142861
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 1.0285714285714285,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857142
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A1",
+      "method": "IBBC",
+      "status": "OPTIMAL",
+      "objective": 19.156428571428556,
+      "bound": 19.156428571428563,
+      "relative_gap": 3.709160781774641e-16,
+      "staff_cost": 14.45,
+      "q1": 5.9375,
+      "q2": 3.8857142857142852,
+      "replay": 19.15642857142857,
+      "seconds": 0.4733705000253394,
+      "x": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "lazy": 12,
+        "mis": 1,
+        "standard_user": 11,
+        "fractional": 18,
+        "repairs": 7
+      },
+      "dual_maxima": [
+        5.937500000000001,
+        3.8857142857142852
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 4.428571428571429,
+            "quantities": {
+              "emergency": 1.1000000000000003,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.0142857142857138,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.0000000000000009,
+            "quantities": {
+              "emergency": 0.40000000000000036,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 1.571428571428572,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 5.9375,
+            "quantities": {
+              "emergency": 0.5,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.875
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.8571428571428568,
+            "quantities": {
+              "emergency": 0.4285714285714284,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 3.8857142857142852,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.9428571428571426
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 2.878571428571429,
+            "quantities": {
+              "emergency": 1.2,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.08571428571428588,
+              "terminal_backlog": 0.02857142857142861
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 1.0285714285714285,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857142
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A2",
+      "method": "EF",
+      "status": "OPTIMAL",
+      "objective": 19.852857142857143,
+      "bound": 19.852857142857143,
+      "relative_gap": 0.0,
+      "staff_cost": 18.55,
+      "q1": 0.0,
+      "q2": 2.171428571428571,
+      "replay": 19.852857142857143,
+      "seconds": 0.015291500021703541,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "diagnostics": {
+        "blocks": 16
+      },
+      "dual_maxima": [
+        -0.0,
+        2.171428571428571
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.0285714285714276,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 1.0285714285714276,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 1.528571428571428,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 2.171428571428571,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A2",
+      "method": "BD",
+      "status": "OPTIMAL",
+      "objective": 19.852857142857143,
+      "bound": 19.852857142857143,
+      "relative_gap": 0.0,
+      "staff_cost": 18.55,
+      "q1": 0.0,
+      "q2": 2.171428571428571,
+      "replay": 19.852857142857143,
+      "seconds": 0.03193150000879541,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "diagnostics": {
+        "cuts": 10,
+        "iterations": 6
+      },
+      "dual_maxima": [
+        -0.0,
+        2.171428571428571
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.0285714285714276,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 1.0285714285714276,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 1.528571428571428,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 2.171428571428571,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "A2",
+      "method": "IBBC",
+      "status": "OPTIMAL",
+      "objective": 19.852857142857143,
+      "bound": 19.852857142857143,
+      "relative_gap": 0.0,
+      "staff_cost": 18.55,
+      "q1": 0.0,
+      "q2": 2.171428571428571,
+      "replay": 19.852857142857143,
+      "seconds": 0.21766379999462515,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "diagnostics": {
+        "lazy": 13,
+        "mis": 2,
+        "standard_user": 5,
+        "fractional": 7,
+        "repairs": 3
+      },
+      "dual_maxima": [
+        -0.0,
+        2.171428571428571
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.0285714285714276,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 1.0285714285714276,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 1.528571428571428,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5142857142857138
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 2.171428571428571,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B0",
+      "method": "EF",
+      "status": "OPTIMAL",
+      "objective": 13.55,
+      "bound": 13.54999999999999,
+      "relative_gap": 7.865786742731736e-16,
+      "staff_cost": 12.85,
+      "q1": 0.39999999999999947,
+      "q2": 0.9000000000000004,
+      "replay": 13.549999999999999,
+      "seconds": 0.008928399998694658,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "blocks": 2
+      },
+      "dual_maxima": [
+        0.3999999999999997,
+        0.9000000000000004
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B0",
+      "method": "BD",
+      "status": "OPTIMAL",
+      "objective": 13.55,
+      "bound": 13.55,
+      "relative_gap": 0.0,
+      "staff_cost": 12.85,
+      "q1": 0.39999999999999947,
+      "q2": 0.9000000000000004,
+      "replay": 13.549999999999999,
+      "seconds": 0.18926399998599663,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "cuts": 22,
+        "iterations": 13
+      },
+      "dual_maxima": [
+        0.3999999999999997,
+        0.9000000000000004
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B0",
+      "method": "IBBC",
+      "status": "OPTIMAL",
+      "objective": 13.55,
+      "bound": 13.55,
+      "relative_gap": 0.0,
+      "staff_cost": 12.85,
+      "q1": 0.39999999999999947,
+      "q2": 0.9000000000000004,
+      "replay": 13.549999999999999,
+      "seconds": 0.05966110003646463,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "lazy": 0,
+        "mis": 0,
+        "standard_user": 0,
+        "fractional": 5,
+        "repairs": 2
+      },
+      "dual_maxima": [
+        0.3999999999999997,
+        0.9000000000000004
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B1",
+      "method": "EF",
+      "status": "OPTIMAL",
+      "objective": 18.7125,
+      "bound": 18.7125,
+      "relative_gap": 0.0,
+      "staff_cost": 12.85,
+      "q1": 4.4,
+      "q2": 6.8375,
+      "replay": 18.7125,
+      "seconds": 0.05458099994575605,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "blocks": 14
+      },
+      "dual_maxima": [
+        4.3999999999999995,
+        6.8375
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 2.399999999999999,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.2999999999999998,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 4.4,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 2.2
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 1.5428571428571427,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.07142857142857134
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.928571428571428,
+            "quantities": {
+              "emergency": 0.714285714285714,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 2.9000000000000004,
+            "quantities": {
+              "emergency": 0.9000000000000001,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 6.8375,
+            "quantities": {
+              "emergency": 0.7000000000000002,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.875,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 5.7125,
+            "quantities": {
+              "emergency": 0.5,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.825
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B1",
+      "method": "BD",
+      "status": "OPTIMAL",
+      "objective": 18.71249999999991,
+      "bound": 18.71249999999991,
+      "relative_gap": 0.0,
+      "staff_cost": 12.85,
+      "q1": 4.4,
+      "q2": 6.8375,
+      "replay": 18.7125,
+      "seconds": 0.21823480003513396,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "cuts": 20,
+        "iterations": 14
+      },
+      "dual_maxima": [
+        4.3999999999999995,
+        6.8375
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 2.399999999999999,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.2999999999999998,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 4.4,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 2.2
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 1.5428571428571427,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.07142857142857134
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.928571428571428,
+            "quantities": {
+              "emergency": 0.714285714285714,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 2.9000000000000004,
+            "quantities": {
+              "emergency": 0.9000000000000001,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 6.8375,
+            "quantities": {
+              "emergency": 0.7000000000000002,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.875,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 5.7125,
+            "quantities": {
+              "emergency": 0.5,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.825
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B1",
+      "method": "IBBC",
+      "status": "OPTIMAL",
+      "objective": 18.712500000000002,
+      "bound": 18.7125,
+      "relative_gap": 1.8985777842621246e-16,
+      "staff_cost": 12.85,
+      "q1": 4.4,
+      "q2": 6.8375,
+      "replay": 18.7125,
+      "seconds": 1.0062175000202842,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "lazy": 16,
+        "mis": 7,
+        "standard_user": 15,
+        "fractional": 33,
+        "repairs": 10
+      },
+      "dual_maxima": [
+        4.3999999999999995,
+        6.8375
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 2.399999999999999,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.2999999999999998,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 4.4,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 2.2
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.39999999999999947,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 1.5428571428571427,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.07142857142857134
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.928571428571428,
+            "quantities": {
+              "emergency": 0.714285714285714,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 2.9000000000000004,
+            "quantities": {
+              "emergency": 0.9000000000000001,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 6.8375,
+            "quantities": {
+              "emergency": 0.7000000000000002,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.875,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.9000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 5.7125,
+            "quantities": {
+              "emergency": 0.5,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 1.825
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B2",
+      "method": "EF",
+      "status": "OPTIMAL",
+      "objective": 20.15,
+      "bound": 20.15,
+      "relative_gap": 0.0,
+      "staff_cost": 18.55,
+      "q1": 1.2571428571428562,
+      "q2": 1.8285714285714278,
+      "replay": 20.15,
+      "seconds": 0.09334610000951216,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          2
+        ]
+      ],
+      "diagnostics": {
+        "blocks": 29
+      },
+      "dual_maxima": [
+        1.2571428571428562,
+        1.8285714285714278
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 1.2571428571428562,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.6285714285714281
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              5
+            ],
+            "cost": 1.8285714285714278,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.21428571428571402
+            }
+          },
+          {
+            "positions": [
+              3,
+              4
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3,
+              5
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B2",
+      "method": "BD",
+      "status": "OPTIMAL",
+      "objective": 20.15,
+      "bound": 20.15,
+      "relative_gap": 0.0,
+      "staff_cost": 18.55,
+      "q1": 1.2571428571428562,
+      "q2": 1.8285714285714278,
+      "replay": 20.15,
+      "seconds": 0.12869290000526235,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          2
+        ]
+      ],
+      "diagnostics": {
+        "cuts": 16,
+        "iterations": 11
+      },
+      "dual_maxima": [
+        1.2571428571428562,
+        1.8285714285714278
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 1.2571428571428562,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.6285714285714281
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              5
+            ],
+            "cost": 1.8285714285714278,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.21428571428571402
+            }
+          },
+          {
+            "positions": [
+              3,
+              4
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3,
+              5
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B2",
+      "method": "IBBC",
+      "status": "OPTIMAL",
+      "objective": 20.15,
+      "bound": 20.15,
+      "relative_gap": 0.0,
+      "staff_cost": 18.55,
+      "q1": 1.2571428571428562,
+      "q2": 1.8285714285714278,
+      "replay": 20.15,
+      "seconds": 1.1158358000102453,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          2
+        ]
+      ],
+      "diagnostics": {
+        "lazy": 15,
+        "mis": 4,
+        "standard_user": 11,
+        "fractional": 30,
+        "repairs": 8
+      },
+      "dual_maxima": [
+        1.2571428571428562,
+        1.8285714285714278
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 1.2571428571428562,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.6285714285714281
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              0,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              1,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              4
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              2,
+              5
+            ],
+            "cost": 1.8285714285714278,
+            "quantities": {
+              "emergency": 0.7,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.21428571428571402
+            }
+          },
+          {
+            "positions": [
+              3,
+              4
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              3,
+              5
+            ],
+            "cost": 0.5000000000000004,
+            "quantities": {
+              "emergency": 0.20000000000000018,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          },
+          {
+            "positions": [
+              4,
+              5
+            ],
+            "cost": 0.0,
+            "quantities": {
+              "emergency": 0.0,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.0
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B3",
+      "method": "EF",
+      "status": "OPTIMAL",
+      "objective": 29.606785714285714,
+      "bound": 29.606785714285714,
+      "relative_gap": 0.0,
+      "staff_cost": 9.8,
+      "q1": 9.158928571428572,
+      "q2": 26.90535714285714,
+      "replay": 29.606785714285714,
+      "seconds": 0.06321449996903539,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "blocks": 29
+      },
+      "dual_maxima": [
+        9.158928571428575,
+        26.90535714285714
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.9714285714285715,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 6.564285714285714,
+            "quantities": {
+              "emergency": 1.6285714285714288,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.2285714285714284,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.9714285714285715,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 5.971428571428572,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 2.2
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 3.1142857142857143,
+            "quantities": {
+              "emergency": 1.1000000000000003,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.157142857142857,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 9.158928571428572,
+            "quantities": {
+              "emergency": 1.4857142857142855,
+              "abandonment": 0.125,
+              "nonterminal_backlog": 1.75,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 3.1142857142857148,
+            "quantities": {
+              "emergency": 1.385714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.07142857142857134
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 6.133928571428571,
+            "quantities": {
+              "emergency": 1.285714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 6.133928571428571,
+            "quantities": {
+              "emergency": 1.285714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 13.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 8.133928571428571,
+            "quantities": {
+              "emergency": 1.985714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 19.4625,
+            "quantities": {
+              "emergency": 1.4000000000000001,
+              "abandonment": 2.7999999999999994,
+              "nonterminal_backlog": 1.3250000000000006,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 7.962499999999999,
+            "quantities": {
+              "emergency": 1.4000000000000001,
+              "abandonment": 0.7999999999999994,
+              "nonterminal_backlog": 0.3250000000000006,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 10.946428571428573,
+            "quantities": {
+              "emergency": 1.5857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 13.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 8.133928571428571,
+            "quantities": {
+              "emergency": 1.985714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 19.4625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 2.175,
+              "nonterminal_backlog": 1.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0,
+              4
+            ],
+            "cost": 7.9625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0,
+              5
+            ],
+            "cost": 10.946428571428573,
+            "quantities": {
+              "emergency": 1.5857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 15.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 1.3857142857142855
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 26.90535714285714,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 4.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 1.0857142857142854
+            }
+          },
+          {
+            "positions": [
+              1,
+              4
+            ],
+            "cost": 15.691071428571428,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 1.4571428571428569,
+              "terminal_backlog": 0.9571428571428569
+            }
+          },
+          {
+            "positions": [
+              1,
+              5
+            ],
+            "cost": 18.21785714285714,
+            "quantities": {
+              "emergency": 2.9,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 2.0107142857142852
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 21.4625,
+            "quantities": {
+              "emergency": 2.1,
+              "abandonment": 2.7999999999999994,
+              "nonterminal_backlog": 1.3250000000000006,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              2,
+              4
+            ],
+            "cost": 9.9625,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              2,
+              5
+            ],
+            "cost": 12.946428571428571,
+            "quantities": {
+              "emergency": 2.2857142857142856,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 2.125
+            }
+          },
+          {
+            "positions": [
+              3,
+              4
+            ],
+            "cost": 21.4625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 3.175,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              3,
+              5
+            ],
+            "cost": 24.275,
+            "quantities": {
+              "emergency": 2.2,
+              "abandonment": 2.175,
+              "nonterminal_backlog": 1.9500000000000002,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              4,
+              5
+            ],
+            "cost": 12.775,
+            "quantities": {
+              "emergency": 2.2,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 1.825
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B3",
+      "method": "BD",
+      "status": "OPTIMAL",
+      "objective": 29.60678571428571,
+      "bound": 29.60678571428571,
+      "relative_gap": 0.0,
+      "staff_cost": 9.8,
+      "q1": 9.158928571428572,
+      "q2": 26.90535714285714,
+      "replay": 29.606785714285714,
+      "seconds": 0.024608400010038167,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "cuts": 8,
+        "iterations": 5
+      },
+      "dual_maxima": [
+        9.158928571428575,
+        26.90535714285714
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.9714285714285715,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 6.564285714285714,
+            "quantities": {
+              "emergency": 1.6285714285714288,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.2285714285714284,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.9714285714285715,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 5.971428571428572,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 2.2
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 3.1142857142857143,
+            "quantities": {
+              "emergency": 1.1000000000000003,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.157142857142857,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 9.158928571428572,
+            "quantities": {
+              "emergency": 1.4857142857142855,
+              "abandonment": 0.125,
+              "nonterminal_backlog": 1.75,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 3.1142857142857148,
+            "quantities": {
+              "emergency": 1.385714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.07142857142857134
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 6.133928571428571,
+            "quantities": {
+              "emergency": 1.285714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 6.133928571428571,
+            "quantities": {
+              "emergency": 1.285714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 13.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 8.133928571428571,
+            "quantities": {
+              "emergency": 1.985714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 19.4625,
+            "quantities": {
+              "emergency": 1.4000000000000001,
+              "abandonment": 2.7999999999999994,
+              "nonterminal_backlog": 1.3250000000000006,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 7.962499999999999,
+            "quantities": {
+              "emergency": 1.4000000000000001,
+              "abandonment": 0.7999999999999994,
+              "nonterminal_backlog": 0.3250000000000006,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 10.946428571428573,
+            "quantities": {
+              "emergency": 1.5857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 13.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 8.133928571428571,
+            "quantities": {
+              "emergency": 1.985714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 19.4625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 2.175,
+              "nonterminal_backlog": 1.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0,
+              4
+            ],
+            "cost": 7.9625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0,
+              5
+            ],
+            "cost": 10.946428571428573,
+            "quantities": {
+              "emergency": 1.5857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 15.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 1.3857142857142855
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 26.90535714285714,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 4.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 1.0857142857142854
+            }
+          },
+          {
+            "positions": [
+              1,
+              4
+            ],
+            "cost": 15.691071428571428,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 1.4571428571428569,
+              "terminal_backlog": 0.9571428571428569
+            }
+          },
+          {
+            "positions": [
+              1,
+              5
+            ],
+            "cost": 18.21785714285714,
+            "quantities": {
+              "emergency": 2.9,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 2.0107142857142852
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 21.4625,
+            "quantities": {
+              "emergency": 2.1,
+              "abandonment": 2.7999999999999994,
+              "nonterminal_backlog": 1.3250000000000006,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              2,
+              4
+            ],
+            "cost": 9.9625,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              2,
+              5
+            ],
+            "cost": 12.946428571428571,
+            "quantities": {
+              "emergency": 2.2857142857142856,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 2.125
+            }
+          },
+          {
+            "positions": [
+              3,
+              4
+            ],
+            "cost": 21.4625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 3.175,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              3,
+              5
+            ],
+            "cost": 24.275,
+            "quantities": {
+              "emergency": 2.2,
+              "abandonment": 2.175,
+              "nonterminal_backlog": 1.9500000000000002,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              4,
+              5
+            ],
+            "cost": 12.775,
+            "quantities": {
+              "emergency": 2.2,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 1.825
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "B3",
+      "method": "IBBC",
+      "status": "OPTIMAL",
+      "objective": 29.606785714285714,
+      "bound": 29.606785714285714,
+      "relative_gap": 0.0,
+      "staff_cost": 9.8,
+      "q1": 9.158928571428572,
+      "q2": 26.90535714285714,
+      "replay": 29.606785714285714,
+      "seconds": 0.10425520001444966,
+      "x": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "y": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "diagnostics": {
+        "lazy": 10,
+        "mis": 0,
+        "standard_user": 2,
+        "fractional": 2,
+        "repairs": 1
+      },
+      "dual_maxima": [
+        9.158928571428575,
+        26.90535714285714
+      ],
+      "primal_replay": [
+        [
+          {
+            "positions": [],
+            "cost": 1.9714285714285715,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 6.564285714285714,
+            "quantities": {
+              "emergency": 1.6285714285714288,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.2285714285714284,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 1.9714285714285715,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 5.971428571428572,
+            "quantities": {
+              "emergency": 0.6857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 2.2
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 3.1142857142857143,
+            "quantities": {
+              "emergency": 1.1000000000000003,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.157142857142857,
+              "terminal_backlog": 0.19999999999999973
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 9.158928571428572,
+            "quantities": {
+              "emergency": 1.4857142857142855,
+              "abandonment": 0.125,
+              "nonterminal_backlog": 1.75,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 3.1142857142857148,
+            "quantities": {
+              "emergency": 1.385714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 0.0,
+              "terminal_backlog": 0.07142857142857134
+            }
+          }
+        ],
+        [
+          {
+            "positions": [],
+            "cost": 6.133928571428571,
+            "quantities": {
+              "emergency": 1.285714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0
+            ],
+            "cost": 6.133928571428571,
+            "quantities": {
+              "emergency": 1.285714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              1
+            ],
+            "cost": 13.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              2
+            ],
+            "cost": 8.133928571428571,
+            "quantities": {
+              "emergency": 1.985714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              3
+            ],
+            "cost": 19.4625,
+            "quantities": {
+              "emergency": 1.4000000000000001,
+              "abandonment": 2.7999999999999994,
+              "nonterminal_backlog": 1.3250000000000006,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              4
+            ],
+            "cost": 7.962499999999999,
+            "quantities": {
+              "emergency": 1.4000000000000001,
+              "abandonment": 0.7999999999999994,
+              "nonterminal_backlog": 0.3250000000000006,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              5
+            ],
+            "cost": 10.946428571428573,
+            "quantities": {
+              "emergency": 1.5857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              0,
+              1
+            ],
+            "cost": 13.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 0.38571428571428545
+            }
+          },
+          {
+            "positions": [
+              0,
+              2
+            ],
+            "cost": 8.133928571428571,
+            "quantities": {
+              "emergency": 1.985714285714286,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              0,
+              3
+            ],
+            "cost": 19.4625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 2.175,
+              "nonterminal_backlog": 1.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0,
+              4
+            ],
+            "cost": 7.9625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              0,
+              5
+            ],
+            "cost": 10.946428571428573,
+            "quantities": {
+              "emergency": 1.5857142857142859,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              1,
+              2
+            ],
+            "cost": 15.405357142857142,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 1.3857142857142855
+            }
+          },
+          {
+            "positions": [
+              1,
+              3
+            ],
+            "cost": 26.90535714285714,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 4.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 1.0857142857142854
+            }
+          },
+          {
+            "positions": [
+              1,
+              4
+            ],
+            "cost": 15.691071428571428,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 1.4571428571428569,
+              "terminal_backlog": 0.9571428571428569
+            }
+          },
+          {
+            "positions": [
+              1,
+              5
+            ],
+            "cost": 18.21785714285714,
+            "quantities": {
+              "emergency": 2.9,
+              "abandonment": 1.125,
+              "nonterminal_backlog": 0.8857142857142855,
+              "terminal_backlog": 2.0107142857142852
+            }
+          },
+          {
+            "positions": [
+              2,
+              3
+            ],
+            "cost": 21.4625,
+            "quantities": {
+              "emergency": 2.1,
+              "abandonment": 2.7999999999999994,
+              "nonterminal_backlog": 1.3250000000000006,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              2,
+              4
+            ],
+            "cost": 9.9625,
+            "quantities": {
+              "emergency": 2.6,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.5
+            }
+          },
+          {
+            "positions": [
+              2,
+              5
+            ],
+            "cost": 12.946428571428571,
+            "quantities": {
+              "emergency": 2.2857142857142856,
+              "abandonment": 0.0,
+              "nonterminal_backlog": 1.125,
+              "terminal_backlog": 2.125
+            }
+          },
+          {
+            "positions": [
+              3,
+              4
+            ],
+            "cost": 21.4625,
+            "quantities": {
+              "emergency": 1.9000000000000001,
+              "abandonment": 3.175,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 0.19999999999999996
+            }
+          },
+          {
+            "positions": [
+              3,
+              5
+            ],
+            "cost": 24.275,
+            "quantities": {
+              "emergency": 2.2,
+              "abandonment": 2.175,
+              "nonterminal_backlog": 1.9500000000000002,
+              "terminal_backlog": 1.825
+            }
+          },
+          {
+            "positions": [
+              4,
+              5
+            ],
+            "cost": 12.775,
+            "quantities": {
+              "emergency": 2.2,
+              "abandonment": 0.17499999999999982,
+              "nonterminal_backlog": 0.9500000000000002,
+              "terminal_backlog": 1.825
+            }
+          }
+        ]
+      ]
+    }
+  ]
+}

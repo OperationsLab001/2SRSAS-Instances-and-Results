@@ -1,7 +1,7 @@
 parameter,value,provenance
 benchmark_classes,"(3,6,12,20); (5,10,24,40); (8,15,24,60)",reported
 base_instances_per_class,10,reported
-shift_lengths,2;4;6;8 consecutive periods,reported
+shift_lengths,2;4;6;8 consecutive periods,NumPy instance arrays
 shift_assignment_cost_cS,"U[80,140]",reported
 service_rate_mu,"U[0.8,1.5]",reported
 capacity_factor_rho,"U[0.75,1.00]",reported
